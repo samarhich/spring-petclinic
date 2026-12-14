@@ -35,7 +35,6 @@
     <nohttp-checkstyle.version>0.0.11</nohttp-checkstyle.version>
     <spring-format.version>0.0.48</spring-format.version>
 
-    <sonar.host.url>http://192.168.33.10:9000</sonar.host.url>
     <sonar.projectKey>spring-petclinic</sonar.projectKey>
     <sonar.projectName>spring-petclinic</sonar.projectName>
   </properties>
